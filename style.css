@@ -1,0 +1,135 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(100deg, rgb(7, 0, 109),rgb(0, 8, 12));
+}
+
+/* Card Layout */
+.card {
+    width: 100%;
+    max-width: 400px;
+    background: linear-gradient(135deg, rgb(1, 51, 116), lightblue);
+    color: #000;
+    margin: 80px auto;
+    border-radius: 20px;
+    padding: 40px 35px;
+    text-align: center;
+}
+
+/* Search Box */
+.search {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.search input {
+    width: 100%;
+    height: 45px;
+    background: rgb(0, 0, 0);
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    padding: 10px 20px;
+    font-size: 17px;
+    color: hsl(0, 0%, 100%);
+    flex: 1;
+    margin-right: 15px;
+}
+
+.search button {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: none;
+    background: rgb(0, 0, 0);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search button img {
+    width: 26px;
+    filter: invert(1);
+}
+
+/* Error Message */
+.error {
+    display: none;
+    text-align: center;
+    font-size: 18px;
+    color: rgb(234, 250, 5);
+    margin-top: 10px;
+}
+
+/* Weather Section */
+.weather {
+    display: none;
+}
+
+.weather-icon {
+    width: 120px;
+    margin-top: 20px;
+}
+
+.temp {
+    font-size: 62px;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+.description {
+    font-size: 24px;
+    font-weight: 500;
+    margin-top: -5px;
+}
+
+.city {
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+/* Details Section */
+.details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.col {
+    background: rgb(42, 51, 82);
+    border-radius: 12px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.col img {
+    width: 40px;
+}
+
+.col p {
+    margin: 2px 0;
+    text-align: left;
+    color: #ffffff;
+}
+
+.humidity,
+.wind-speed,
+.rain-chance,
+.snow-chance,
+.mist-level {
+    font-size: 22px;
+    font-weight: 600;
+}
